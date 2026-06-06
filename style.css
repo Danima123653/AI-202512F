@@ -1,0 +1,23 @@
+#navbar{
+  
+}
+.cen{
+    margin-left: auto;
+    margin-right: auto;
+    gap: 5rem;
+}
+#logo{
+    height: 30px;
+}
+#font{
+    color: rgb(2, 1, 1);
+    font-size: 25px;
+}
+body{
+   
+  font-family: "Dancing Script", cursive;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+
+}

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>LOGIN PAGE</h1>
+    <input type="email" placeholder="ENTER YOUR EMAIL" id="loginemail">
+    <br>
+    <input type="password" placeholder="ENTER PASSWORD" id="loginpassword">
+    <br><br>
+    <button onclick="login()">LOGIN</button>
+    <script>
+        function login(){
+            let email=document.getElementById("loginemail").value
+            let password= document.getElementById("loginpassword").value;
+            let savedata=localStorage.getItem("user");
+            let user= JSON.parse(savedata);
+
+            if(email===user.email && password===user.password){
+                alert("login successfull")
+                window.location.href="comparision.html";
+            }
+            else{
+                alert("email aur password wrong")
+            }
+        }
+    </script>
+</body>
+</html>

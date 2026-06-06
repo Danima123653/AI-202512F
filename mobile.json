@@ -1,0 +1,20 @@
+[
+    {
+        "id":"1001",
+        "name":"IPHONE",
+        "price":"155000",
+        "image":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSqJhy-BUkj_l0LY2mwzPPRfQpEvkuTGL8fw&s"
+    },
+    {
+        "id":"1002",
+        "name":"SAMSUNG",
+        "price":"110000",
+        "image":"https://cubeonline.pk/cdn/shop/files/Samsung-Galaxy-S24-Ultra-Titanium-Gray-2_1024x1024.jpg?v=1708499718"
+    },
+    {
+         "id":"1003",
+        "name":"REAL ME",
+        "price":"15000",
+        "image":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTlgav6dSx2UgzZSHUB3yy-_tgR-nnykP0bpw&s"
+    }
+]
